@@ -1,0 +1,43 @@
+{
+  "task": "MarkorCreateNote",
+  "suite": "level1-v1",
+  "seed": 1000,
+  "params": {
+    "file_name": "edited_warm_bear.txt",
+    "text": "Parents' evening at school this Wednesday."
+  },
+  "goal": "Create a new note in Markor named edited_warm_bear.txt with the following text: Parents' evening at school this Wednesday.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:47:36",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "I created the note in Markor: `edited_warm_bear.txt` (in Documents), containing exactly \"Parents' evening at school this Wednesday.\" I saved it and reopened the file to confirm the text persisted.",
+  "actions": 9,
+  "seconds": 63.0,
+  "model_seconds": 6.7,
+  "phone_seconds": 55.1,
+  "prompt_tokens": 48138,
+  "completion_tokens": 582,
+  "reasoning_tokens": 99,
+  "cost_usd": 0.0012,
+  "providers_seen": [
+    "Fireworks"
+  ],
+  "video": "video.mp4",
+  "finished": "2026-12-19T10:48:44"
+}

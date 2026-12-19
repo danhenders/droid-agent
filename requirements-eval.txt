@@ -1,0 +1,4 @@
+# For eval/ only (task set-up and checks):
+# AndroidWorld, installed from source: https://github.com/google-research/android_world
+android_env>=1.2.3
+absl-py

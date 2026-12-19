@@ -1,0 +1,27 @@
+{
+  "task": "MarkorEditNote",
+  "suite": "level1-v1",
+  "seed": 1001,
+  "params": {
+    "file_name": "note_XdV1f.txt",
+    "edit_type": "header",
+    "header": "A journey of a thousand miles begins with a single step."
+  },
+  "goal": "Edit note_XdV1f.txt in Markor. Add to the top of the note A journey of a thousand miles begins with a single step.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:48:46"
+}

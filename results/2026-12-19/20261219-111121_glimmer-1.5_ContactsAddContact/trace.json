@@ -1,0 +1,1156 @@
+[
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.33,
+  "t": 1797678685.9
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.34,
+  "t": 1797678686.24
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.33,
+  "t": 1797678686.57
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.32,
+  "t": 1797678686.89
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.35,
+  "t": 1797678687.24
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.32,
+  "t": 1797678687.55
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.35,
+  "t": 1797678687.9
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_open",
+  "args": {
+   "name": "Contacts"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "opened": true,
+    "package": "com.google.android.contacts",
+    "texts": [
+     {
+      "text": "Search",
+      "x": 44,
+      "y": 81,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Search contacts",
+      "x": 127,
+      "y": 81,
+      "w": 117,
+      "h": 24
+     },
+     {
+      "text": "Sign in",
+      "x": 370,
+      "y": 81,
+      "w": 51,
+      "h": 48
+     },
+     {
+      "text": "All contacts",
+      "x": 92,
+      "y": 145,
+      "w": 76,
+      "h": 20
+     },
+     {
+      "text": "View labels",
+      "x": 324,
+      "y": 145,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Show list filters",
+      "x": 372,
+      "y": 145,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "No contacts yet",
+      "x": 206,
+      "y": 557,
+      "w": 171,
+      "h": 32
+     },
+     {
+      "text": "Create contact",
+      "x": 359,
+      "y": 766,
+      "w": 56,
+      "h": 56
+     },
+     {
+      "text": "Contacts",
+      "x": 121,
+      "y": 866,
+      "w": 52,
+      "h": 16,
+      "selected": true
+     },
+     {
+      "text": "Organize",
+      "x": 290,
+      "y": 866,
+      "w": 52,
+      "h": 16
+     }
+    ],
+    "settled": false,
+    "keyboard_visible": false,
+    "outcome": "verified",
+    "reason": "ok"
+   }
+  },
+  "content": "{\"tool\": \"phone_open\", \"args\": {\"name\": \"Contacts\"}}",
+  "reasoning": "",
+  "model_s": 0.43,
+  "phone_s": 10.29,
+  "image": "step07.jpg",
+  "t": 1797678699.32
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "Create contact"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 359,
+    "tapped_y": 766,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "First name",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "hint": true
+     },
+     {
+      "text": "Last name",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "hint": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     },
+     {
+      "text": "Phone (Mobile)",
+      "x": 106,
+      "y": 590,
+      "w": 83,
+      "h": 16
+     },
+     {
+      "text": "🇺🇸",
+      "x": 68,
+      "y": 619,
+      "w": 20,
+      "h": 24
+     },
+     {
+      "text": "+1",
+      "x": 206,
+      "y": 614,
+      "w": 315,
+      "h": 64,
+      "editable": true
+     },
+     {
+      "text": "Delete",
+      "x": 388,
+      "y": 621,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add phone",
+      "x": 85,
+      "y": 671,
+      "w": 70,
+      "h": 20
+     },
+     {
+      "text": "Add email",
+      "x": 222,
+      "y": 735,
+      "w": 64,
+      "h": 20
+     },
+     {
+      "text": "Add birthday",
+      "x": 222,
+      "y": 799,
+      "w": 84,
+      "h": 20
+     },
+     {
+      "text": "Add address",
+      "x": 222,
+      "y": 863,
+      "w": 81,
+      "h": 20
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"tool\": \"phone_tap\", \"args\": {\"label\": \"Create contact\"}}",
+  "reasoning": "",
+  "model_s": 0.39,
+  "phone_s": 9.63,
+  "image": "step08.jpg",
+  "t": 1797678710.01
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "Ava",
+   "label": "First name"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 3,
+    "tapped_x": 206,
+    "tapped_y": 388,
+    "committed": true,
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Last name",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "hint": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"tool\": \"phone_type\", \"args\": { \"text\": \"Ava\", \"label\": \"First name\" } }",
+  "reasoning": "",
+  "model_s": 3.97,
+  "phone_s": 17.9,
+  "image": "step09.jpg",
+  "t": 1797678732.6
+ },
+ {
+  "kind": "bad_json",
+  "content": "{}",
+  "reasoning": "",
+  "model_s": 0.47,
+  "t": 1797678733.08
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "Martin",
+   "label": "Last name"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 6,
+    "tapped_x": 206,
+    "tapped_y": 457,
+    "committed": true,
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Martin",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"tool\": \"phone_type\", \"args\": { \"text\": \"Martin\", \"label\": \"Last name\" } }",
+  "reasoning": "",
+  "model_s": 0.47,
+  "phone_s": 18.82,
+  "image": "step11.jpg",
+  "t": 1797678753.03
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "9883350295",
+   "label": "+1"
+  },
+  "result": {
+   "ok": false,
+   "error": "label not found on screen: +1",
+   "payload": {}
+  },
+  "content": "{ \"tool\": \"phone_type\", \"args\": { \"text\": \"9883350295\", \"label\": \"+1\" } }",
+  "reasoning": "",
+  "model_s": 0.43,
+  "phone_s": 4.64,
+  "image": "step12.jpg",
+  "t": 1797678758.8
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_screen",
+  "args": {
+   "include_image": false
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "width": 411,
+    "height": 914,
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Martin",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     }
+    ],
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"tool\": \"phone_screen\", \"args\": {\"include_image\": false}}",
+  "reasoning": "",
+  "model_s": 0.44,
+  "phone_s": 3.06,
+  "image": "step13.jpg",
+  "t": 1797678763.0
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_swipe",
+  "args": {
+   "direction": "up"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Martin",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"tool\": \"phone_swipe\", \"args\": { \"direction\": \"up\" } }",
+  "reasoning": "",
+  "model_s": 0.44,
+  "phone_s": 7.49,
+  "image": "step14.jpg",
+  "t": 1797678771.55
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "back"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "back",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 213,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 297,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 388,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Martin",
+      "x": 206,
+      "y": 457,
+      "w": 315,
+      "h": 59,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 538,
+      "w": 70,
+      "h": 24
+     },
+     {
+      "text": "Phone (Mobile)",
+      "x": 106,
+      "y": 590,
+      "w": 83,
+      "h": 16
+     },
+     {
+      "text": "🇺🇸",
+      "x": 68,
+      "y": 619,
+      "w": 20,
+      "h": 24
+     },
+     {
+      "text": "+1",
+      "x": 206,
+      "y": 614,
+      "w": 315,
+      "h": 64,
+      "editable": true
+     },
+     {
+      "text": "Delete",
+      "x": 388,
+      "y": 621,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add phone",
+      "x": 85,
+      "y": 671,
+      "w": 70,
+      "h": 20
+     },
+     {
+      "text": "Add email",
+      "x": 222,
+      "y": 735,
+      "w": 64,
+      "h": 20
+     },
+     {
+      "text": "Add birthday",
+      "x": 222,
+      "y": 799,
+      "w": 84,
+      "h": 20
+     },
+     {
+      "text": "Add address",
+      "x": 222,
+      "y": 863,
+      "w": 81,
+      "h": 20
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{ \"tool\": \"phone_key\", \"args\": { \"key\": \"back\" } }",
+  "reasoning": "",
+  "model_s": 0.44,
+  "phone_s": 7.64,
+  "image": "step15.jpg",
+  "t": 1797678780.25
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "9883350295",
+   "x": 206,
+   "y": 614
+  },
+  "result": {
+   "ok": false,
+   "error": "the field does not read back the text",
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 10,
+    "tapped_x": 206,
+    "tapped_y": 614,
+    "committed": false,
+    "stage": "verify",
+    "texts": [
+     {
+      "text": "Cancel",
+      "x": 28,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Create contact",
+      "x": 130,
+      "y": 81,
+      "w": 146,
+      "h": 28
+     },
+     {
+      "text": "Save",
+      "x": 319,
+      "y": 81,
+      "w": 32,
+      "h": 20
+     },
+     {
+      "text": "More options",
+      "x": 383,
+      "y": 81,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Add contact photo",
+      "x": 206,
+      "y": 189,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add picture",
+      "x": 206,
+      "y": 273,
+      "w": 75,
+      "h": 20
+     },
+     {
+      "text": "Ava",
+      "x": 206,
+      "y": 364,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Martin",
+      "x": 206,
+      "y": 432,
+      "w": 315,
+      "h": 59,
+      "editable": true
+     },
+     {
+      "text": "Company",
+      "x": 99,
+      "y": 514,
+      "w": 70,
+      "h": 24
+     },
+     {
+      "text": "Phone",
+      "x": 82,
+      "y": 566,
+      "w": 35,
+      "h": 16
+     },
+     {
+      "text": "🇺🇸",
+      "x": 68,
+      "y": 594,
+      "w": 20,
+      "h": 24
+     },
+     {
+      "text": "+1 988-335-0295",
+      "x": 206,
+      "y": 590,
+      "w": 315,
+      "h": 64,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Delete",
+      "x": 388,
+      "y": 596,
+      "w": 24,
+      "h": 24
+     },
+     {
+      "text": "Mobile",
+      "x": 206,
+      "y": 638,
+      "w": 315,
+      "h": 16,
+      "editable": true
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"tool\": \"phone_type\", \"args\": {\"text\": \"9883350295\", \"x\": 206, \"y\": 614}}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 19.33,
+  "image": "step16.jpg",
+  "t": 1797678800.82
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "Save"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 319,
+    "tapped_y": 81,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "Navigate up",
+      "x": 28,
+      "y": 81,
+      "w": 56,
+      "h": 56
+     },
+     {
+      "text": "Edit contact",
+      "x": 290,
+      "y": 80,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Add to Favorites",
+      "x": 339,
+      "y": 80,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Contact settings",
+      "x": 387,
+      "y": 80,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Contact photo",
+      "x": 206,
+      "y": 220,
+      "w": 182,
+      "h": 182
+     },
+     {
+      "text": "Ava Martin",
+      "x": 206,
+      "y": 352,
+      "w": 371,
+      "h": 41
+     },
+     {
+      "text": "Call",
+      "x": 86,
+      "y": 430,
+      "w": 120,
+      "h": 91
+     },
+     {
+      "text": "Message",
+      "x": 206,
+      "y": 430,
+      "w": 120,
+      "h": 91
+     },
+     {
+      "text": "Video",
+      "x": 326,
+      "y": 430,
+      "w": 120,
+      "h": 91
+     },
+     {
+      "text": "Contact info",
+      "x": 78,
+      "y": 512,
+      "w": 93,
+      "h": 25
+     },
+     {
+      "text": "+1 988-335-0295",
+      "x": 134,
+      "y": 566,
+      "w": 123,
+      "h": 24
+     },
+     {
+      "text": "Call Mobile +1 988-335-0295",
+      "x": 206,
+      "y": 577,
+      "w": 379,
+      "h": 74
+     },
+     {
+      "text": "Message Mobile +1 988-335-0295",
+      "x": 367,
+      "y": 577,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Mobile",
+      "x": 94,
+      "y": 589,
+      "w": 43,
+      "h": 21
+     },
+     {
+      "text": "Contact settings",
+      "x": 78,
+      "y": 668,
+      "w": 124,
+      "h": 24
+     },
+     {
+      "text": "Contact ringtone",
+      "x": 118,
+      "y": 724,
+      "w": 124,
+      "h": 24
+     },
+     {
+      "text": "Default (Flutey Phone)",
+      "x": 126,
+      "y": 746,
+      "w": 139,
+      "h": 20
+     },
+     {
+      "text": "Share contact",
+      "x": 107,
+      "y": 805,
+      "w": 102,
+      "h": 24
+     },
+     {
+      "text": "Add to home screen",
+      "x": 130,
+      "y": 861,
+      "w": 147,
+      "h": 24
+     },
+     {
+      "text": "Send to voicemail",
+      "x": 121,
+      "y": 912,
+      "w": 129,
+      "h": 5
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"tool\": \"phone_tap\", \"args\": {\"label\": \"Save\"}}",
+  "reasoning": "",
+  "model_s": 0.53,
+  "phone_s": 10.98,
+  "image": "step17.jpg",
+  "t": 1797678813.01
+ },
+ {
+  "kind": "reply",
+  "content": "Created a new contact for Ava Martin with phone number +1 988-335-0295.",
+  "reasoning": "",
+  "model_s": 0.56,
+  "t": 1797678813.57
+ }
+]

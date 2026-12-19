@@ -1,0 +1,44 @@
+{
+  "task": "MarkorEditNote",
+  "suite": "level1-v1",
+  "seed": 1001,
+  "params": {
+    "file_name": "note_XdV1f.txt",
+    "edit_type": "header",
+    "header": "A journey of a thousand miles begins with a single step."
+  },
+  "goal": "Edit note_XdV1f.txt in Markor. Add to the top of the note A journey of a thousand miles begins with a single step.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:48:46",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "I added the sentence \"A journey of a thousand miles begins with a single step.\" as a new first line of note_XdV1f.txt in Markor, kept the original line \"Pick up groceries: Milk and Bread and Apples.\" below it, saved the file, and reopened it to confirm the change persisted.",
+  "actions": 11,
+  "seconds": 63.6,
+  "model_seconds": 10.2,
+  "phone_seconds": 52.1,
+  "prompt_tokens": 79907,
+  "completion_tokens": 939,
+  "reasoning_tokens": 402,
+  "cost_usd": 0.00304,
+  "providers_seen": [
+    "Fireworks"
+  ],
+  "video": "video.mp4",
+  "finished": "2026-12-19T10:49:54"
+}

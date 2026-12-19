@@ -1,0 +1,8934 @@
+[
+ {
+  "kind": "tool",
+  "tool": "phone_open",
+  "args": {
+   "name": "Markor"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "opened": true,
+    "package": "net.gsantner.markor",
+    "texts": [
+     {
+      "text": "Markor",
+      "x": 49,
+      "y": 77,
+      "w": 65,
+      "h": 27
+     },
+     {
+      "text": "Go to",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Sort by",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "..",
+      "x": 66,
+      "y": 118,
+      "w": 11,
+      "h": 26
+     },
+     {
+      "text": "Folder ..",
+      "x": 206,
+      "y": 128,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "/storage/emulated/0/Documents",
+      "x": 171,
+      "y": 140,
+      "w": 221,
+      "h": 20
+     },
+     {
+      "text": ".app",
+      "x": 79,
+      "y": 172,
+      "w": 37,
+      "h": 26
+     },
+     {
+      "text": "Folder .app",
+      "x": 206,
+      "y": 182,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:37",
+      "x": 122,
+      "y": 195,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_01_03_research_paper_summary.md",
+      "x": 206,
+      "y": 248,
+      "w": 411,
+      "h": 68
+     },
+     {
+      "text": "2023_01_03_research_paper_summary.md",
+      "x": 228,
+      "y": 238,
+      "w": 335,
+      "h": 48
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 272,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_03_01_reading_list_2024.md",
+      "x": 206,
+      "y": 314,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "2023_03_01_reading_list_2024.md",
+      "x": 207,
+      "y": 304,
+      "w": 293,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 327,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "2023_04_30_note_XdV1f.txt",
+      "x": 179,
+      "y": 359,
+      "w": 237,
+      "h": 26
+     },
+     {
+      "text": "File 2023_04_30_note_XdV1f.txt",
+      "x": 206,
+      "y": 369,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 382,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_10_03_weekend_todo_list.md",
+      "x": 206,
+      "y": 424,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "2023_10_03_weekend_todo_list.md",
+      "x": 210,
+      "y": 414,
+      "w": 301,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 437,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "backup_art_project_sketches.md",
+      "x": 201,
+      "y": 469,
+      "w": 281,
+      "h": 26
+     },
+     {
+      "text": "File backup_art_project_sketches.md",
+      "x": 206,
+      "y": 479,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 492,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File backup_budget_home_renovation.md",
+      "x": 206,
+      "y": 534,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "backup_budget_home_renovation.md",
+      "x": 219,
+      "y": 524,
+      "w": 318,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 546,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "copy_startup_ideas_launch.md",
+      "x": 192,
+      "y": 578,
+      "w": 263,
+      "h": 26
+     },
+     {
+      "text": "File copy_startup_ideas_launch.md",
+      "x": 206,
+      "y": 589,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 601,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File HXfv_birthday_gift_ideas_mom.md",
+      "x": 206,
+      "y": 643,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "HXfv_birthday_gift_ideas_mom.md",
+      "x": 209,
+      "y": 633,
+      "w": 298,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 656,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "note_XdV1f.txt",
+      "x": 124,
+      "y": 688,
+      "w": 127,
+      "h": 26
+     },
+     {
+      "text": "File note_XdV1f.txt",
+      "x": 206,
+      "y": 698,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 711,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "reading_list_2024_copy.md",
+      "x": 175,
+      "y": 743,
+      "w": 230,
+      "h": 26
+     },
+     {
+      "text": "File reading_list_2024_copy.md",
+      "x": 206,
+      "y": 753,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 766,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "startup_ideas_launch_final.md",
+      "x": 190,
+      "y": 798,
+      "w": 260,
+      "h": 26
+     },
+     {
+      "text": "Create a new file or folder",
+      "x": 367,
+      "y": 790,
+      "w": 56,
+      "h": 56
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 821,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File startup_ideas_launch_final.md",
+      "x": 206,
+      "y": 808,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "Files",
+      "x": 51,
+      "y": 875,
+      "w": 29,
+      "h": 19,
+      "selected": true
+     },
+     {
+      "text": "To-Do",
+      "x": 154,
+      "y": 876,
+      "w": 32,
+      "h": 16
+     },
+     {
+      "text": "QuickNote",
+      "x": 257,
+      "y": 876,
+      "w": 57,
+      "h": 16
+     },
+     {
+      "text": "More",
+      "x": 360,
+      "y": 876,
+      "w": 28,
+      "h": 16
+     }
+    ],
+    "settled": true,
+    "keyboard_visible": false,
+    "outcome": "verified",
+    "reason": "ok"
+   }
+  },
+  "content": "{\"args\": {\"name\": \"Markor\"}, \"tool\": \"phone_open\"}",
+  "reasoning": "",
+  "model_s": 0.46,
+  "phone_s": 8.82,
+  "image": "step00.jpg",
+  "t": 1797678935.99
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "note_XdV1f.txt"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 124,
+    "tapped_y": 688,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 474,
+      "w": 411,
+      "h": 739,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 868,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"label\": \"note_XdV1f.txt\"}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.55,
+  "phone_s": 9.68,
+  "image": "step01.jpg",
+  "t": 1797678946.89
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_screen",
+  "args": {
+   "include_image": false
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "width": 411,
+    "height": 914,
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 474,
+      "w": 411,
+      "h": 739,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 868,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"include_image\": false}, \"tool\": \"phone_screen\"}",
+  "reasoning": "",
+  "model_s": 0.45,
+  "phone_s": 2.99,
+  "image": "step02.jpg",
+  "t": 1797678951.01
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "x": 206,
+   "y": 474
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 206,
+    "tapped_y": 474,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"x\": 206, \"y\": 474}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.51,
+  "phone_s": 7.28,
+  "image": "step03.jpg",
+  "t": 1797678959.49
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+home"
+  },
+  "result": {
+   "ok": false,
+   "error": "unsupported key on Android: ctrl+home. Use one of: back, backspace, ctrl+a, ctrl+c, ctrl+v, ctrl+x, delete, down, enter, esc, home, left, lock, notifications, power, quick_settings, recents, return, right, screenshot, space, tab, up",
+   "payload": {}
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+home\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.47,
+  "phone_s": 0.0,
+  "image": "step04.jpg",
+  "t": 1797678960.64
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "home"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "home",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "Sun, Oct 15",
+      "x": 82,
+      "y": 137,
+      "w": 101,
+      "h": 24
+     },
+     {
+      "text": "At a glance",
+      "x": 206,
+      "y": 137,
+      "w": 360,
+      "h": 104
+     },
+     {
+      "text": "Home",
+      "x": 206,
+      "y": 470,
+      "w": 411,
+      "h": 842
+     },
+     {
+      "text": "Gmail",
+      "x": 159,
+      "y": 617,
+      "w": 78,
+      "h": 104
+     },
+     {
+      "text": "Photos",
+      "x": 253,
+      "y": 617,
+      "w": 78,
+      "h": 104
+     },
+     {
+      "text": "YouTube",
+      "x": 347,
+      "y": 617,
+      "w": 78,
+      "h": 104
+     },
+     {
+      "text": "Phone",
+      "x": 65,
+      "y": 751,
+      "w": 66,
+      "h": 74
+     },
+     {
+      "text": "Messages",
+      "x": 159,
+      "y": 751,
+      "w": 66,
+      "h": 74
+     },
+     {
+      "text": "Chrome",
+      "x": 253,
+      "y": 751,
+      "w": 66,
+      "h": 74
+     },
+     {
+      "text": "Gmail",
+      "x": 347,
+      "y": 751,
+      "w": 66,
+      "h": 74
+     },
+     {
+      "text": "Google app",
+      "x": 62,
+      "y": 841,
+      "w": 48,
+      "h": 48
+     },
+     {
+      "text": "Google search",
+      "x": 206,
+      "y": 841,
+      "w": 343,
+      "h": 63
+     },
+     {
+      "text": "Voice search",
+      "x": 301,
+      "y": 841,
+      "w": 48,
+      "h": 63
+     },
+     {
+      "text": "Google Lens",
+      "x": 349,
+      "y": 841,
+      "w": 48,
+      "h": 63
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"key\": \"home\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.43,
+  "phone_s": 9.36,
+  "image": "step05.jpg",
+  "t": 1797678973.28
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_open",
+  "args": {
+   "name": "Markor"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "opened": true,
+    "package": "net.gsantner.markor",
+    "texts": [
+     {
+      "text": "Markor",
+      "x": 49,
+      "y": 77,
+      "w": 65,
+      "h": 27
+     },
+     {
+      "text": "Go to",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Sort by",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "..",
+      "x": 66,
+      "y": 118,
+      "w": 11,
+      "h": 26
+     },
+     {
+      "text": "Folder ..",
+      "x": 206,
+      "y": 128,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "/storage/emulated/0/Documents",
+      "x": 171,
+      "y": 140,
+      "w": 221,
+      "h": 20
+     },
+     {
+      "text": ".app",
+      "x": 79,
+      "y": 172,
+      "w": 37,
+      "h": 26
+     },
+     {
+      "text": "Folder .app",
+      "x": 206,
+      "y": 182,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:37",
+      "x": 122,
+      "y": 195,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_01_03_research_paper_summary.md",
+      "x": 206,
+      "y": 248,
+      "w": 411,
+      "h": 68
+     },
+     {
+      "text": "2023_01_03_research_paper_summary.md",
+      "x": 228,
+      "y": 238,
+      "w": 335,
+      "h": 48
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 272,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_03_01_reading_list_2024.md",
+      "x": 206,
+      "y": 314,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "2023_03_01_reading_list_2024.md",
+      "x": 207,
+      "y": 304,
+      "w": 293,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 327,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "2023_04_30_note_XdV1f.txt",
+      "x": 179,
+      "y": 359,
+      "w": 237,
+      "h": 26
+     },
+     {
+      "text": "File 2023_04_30_note_XdV1f.txt",
+      "x": 206,
+      "y": 369,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 382,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File 2023_10_03_weekend_todo_list.md",
+      "x": 206,
+      "y": 424,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "2023_10_03_weekend_todo_list.md",
+      "x": 210,
+      "y": 414,
+      "w": 301,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 437,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "backup_art_project_sketches.md",
+      "x": 201,
+      "y": 469,
+      "w": 281,
+      "h": 26
+     },
+     {
+      "text": "File backup_art_project_sketches.md",
+      "x": 206,
+      "y": 479,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 492,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File backup_budget_home_renovation.md",
+      "x": 206,
+      "y": 534,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "backup_budget_home_renovation.md",
+      "x": 219,
+      "y": 524,
+      "w": 318,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 546,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "copy_startup_ideas_launch.md",
+      "x": 192,
+      "y": 578,
+      "w": 263,
+      "h": 26
+     },
+     {
+      "text": "File copy_startup_ideas_launch.md",
+      "x": 206,
+      "y": 589,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 601,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File HXfv_birthday_gift_ideas_mom.md",
+      "x": 206,
+      "y": 643,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "HXfv_birthday_gift_ideas_mom.md",
+      "x": 209,
+      "y": 633,
+      "w": 298,
+      "h": 26
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 656,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "note_XdV1f.txt",
+      "x": 124,
+      "y": 688,
+      "w": 127,
+      "h": 26
+     },
+     {
+      "text": "File note_XdV1f.txt",
+      "x": 206,
+      "y": 698,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 711,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "reading_list_2024_copy.md",
+      "x": 175,
+      "y": 743,
+      "w": 230,
+      "h": 26
+     },
+     {
+      "text": "File reading_list_2024_copy.md",
+      "x": 206,
+      "y": 753,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 766,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "startup_ideas_launch_final.md",
+      "x": 190,
+      "y": 798,
+      "w": 260,
+      "h": 26
+     },
+     {
+      "text": "Create a new file or folder",
+      "x": 367,
+      "y": 790,
+      "w": 56,
+      "h": 56
+     },
+     {
+      "text": "10/15/2023, 15:35",
+      "x": 122,
+      "y": 821,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "File startup_ideas_launch_final.md",
+      "x": 206,
+      "y": 808,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "Files",
+      "x": 51,
+      "y": 875,
+      "w": 29,
+      "h": 19,
+      "selected": true
+     },
+     {
+      "text": "To-Do",
+      "x": 154,
+      "y": 876,
+      "w": 32,
+      "h": 16
+     },
+     {
+      "text": "QuickNote",
+      "x": 257,
+      "y": 876,
+      "w": 57,
+      "h": 16
+     },
+     {
+      "text": "More",
+      "x": 360,
+      "y": 876,
+      "w": 28,
+      "h": 16
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": false,
+    "outcome": "verified",
+    "reason": "ok"
+   }
+  },
+  "content": "{ \"args\": {\"name\": \"Markor\"}, \"tool\": \"phone_open\"}",
+  "reasoning": "",
+  "model_s": 0.46,
+  "phone_s": 7.98,
+  "image": "step06.jpg",
+  "t": 1797678982.38
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "note_XdV1f.txt"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 124,
+    "tapped_y": 688,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 474,
+      "w": 411,
+      "h": 739,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 868,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"label\": \"note_XdV1f.txt\"}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.46,
+  "phone_s": 8.64,
+  "image": "step07.jpg",
+  "t": 1797678992.14
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "x": 206,
+   "y": 474
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 206,
+    "tapped_y": 474,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"x\": 206, \"y\": 474}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.45,
+  "phone_s": 7.5,
+  "image": "step08.jpg",
+  "t": 1797679000.85
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.72,
+  "phone_s": 6.98,
+  "image": "step09.jpg",
+  "t": 1797679009.19
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "left"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "left",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"left\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.58,
+  "phone_s": 6.9,
+  "image": "step10.jpg",
+  "t": 1797679017.37
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "A journey of a thousand miles begins with a single step.\n",
+   "x": 206,
+   "y": 318
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 57,
+    "tapped_x": 206,
+    "tapped_y": 318,
+    "committed": true,
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"text\": \"A journey of a thousand miles begins with a single step.\\n\", \"x\": 206, \"y\": 318}, \"tool\": \"phone_type\"}",
+  "reasoning": "",
+  "model_s": 0.59,
+  "phone_s": 16.95,
+  "image": "step11.jpg",
+  "t": 1797679035.62
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 6.98,
+  "image": "step12.jpg",
+  "t": 1797679043.84
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+c"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+c",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+c\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.46,
+  "phone_s": 7.47,
+  "image": "step13.jpg",
+  "t": 1797679052.48
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.62,
+  "phone_s": 7.92,
+  "image": "step14.jpg",
+  "t": 1797679061.73
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.58,
+  "phone_s": 7.08,
+  "image": "step15.jpg",
+  "t": 1797679070.05
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.54,
+  "phone_s": 6.99,
+  "image": "step16.jpg",
+  "t": 1797679078.31
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.57,
+  "phone_s": 6.99,
+  "image": "step17.jpg",
+  "t": 1797679086.62
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.91,
+  "phone_s": 7.27,
+  "image": "step18.jpg",
+  "t": 1797679095.51
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.59,
+  "phone_s": 6.93,
+  "image": "step19.jpg",
+  "t": 1797679103.71
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.87,
+  "phone_s": 7.54,
+  "image": "step20.jpg",
+  "t": 1797679112.8
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 5.82,
+  "image": "step21.jpg",
+  "t": 1797679119.28
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 3.85,
+  "image": "step22.jpg",
+  "t": 1797679123.78
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.51,
+  "phone_s": 4.49,
+  "image": "step23.jpg",
+  "t": 1797679128.91
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.5,
+  "phone_s": 5.11,
+  "image": "step24.jpg",
+  "t": 1797679134.65
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 3.8,
+  "image": "step25.jpg",
+  "t": 1797679139.14
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 5.07,
+  "image": "step26.jpg",
+  "t": 1797679144.89
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 1.68,
+  "phone_s": 4.56,
+  "image": "step27.jpg",
+  "t": 1797679151.26
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.57,
+  "phone_s": 3.82,
+  "image": "step28.jpg",
+  "t": 1797679155.78
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 4.48,
+  "image": "step29.jpg",
+  "t": 1797679160.91
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.62,
+  "phone_s": 5.11,
+  "image": "step30.jpg",
+  "t": 1797679166.75
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.54,
+  "phone_s": 3.82,
+  "image": "step31.jpg",
+  "t": 1797679171.23
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.66,
+  "phone_s": 4.52,
+  "image": "step32.jpg",
+  "t": 1797679176.53
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.55,
+  "phone_s": 5.04,
+  "image": "step33.jpg",
+  "t": 1797679182.25
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 3.79,
+  "image": "step34.jpg",
+  "t": 1797679186.67
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+x\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 5.04,
+  "image": "step35.jpg",
+  "t": 1797679192.4
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 5.54,
+  "image": "step36.jpg",
+  "t": 1797679198.63
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+a\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.57,
+  "phone_s": 3.8,
+  "image": "step37.jpg",
+  "t": 1797679203.11
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+x\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.55,
+  "phone_s": 7.72,
+  "image": "step38.jpg",
+  "t": 1797679212.08
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+v\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.55,
+  "phone_s": 6.45,
+  "image": "step39.jpg",
+  "t": 1797679219.21
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.59,
+  "phone_s": 7.17,
+  "image": "step40.jpg",
+  "t": 1797679227.59
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 8.16,
+  "image": "step41.jpg",
+  "t": 1797679236.97
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+v\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.6,
+  "phone_s": 7.39,
+  "image": "step42.jpg",
+  "t": 1797679245.59
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 6.82,
+  "image": "step43.jpg",
+  "t": 1797679253.57
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.57,
+  "phone_s": 7.86,
+  "image": "step44.jpg",
+  "t": 1797679262.59
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.54,
+  "phone_s": 7.18,
+  "image": "step45.jpg",
+  "t": 1797679270.98
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.6,
+  "phone_s": 6.66,
+  "image": "step46.jpg",
+  "t": 1797679278.76
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 7.63,
+  "image": "step47.jpg",
+  "t": 1797679287.8
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.49,
+  "phone_s": 6.51,
+  "image": "step48.jpg",
+  "t": 1797679295.38
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.53,
+  "phone_s": 6.54,
+  "image": "step49.jpg",
+  "t": 1797679303.07
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.56,
+  "phone_s": 6.55,
+  "image": "step50.jpg",
+  "t": 1797679310.97
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{ \"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.62,
+  "phone_s": 6.12,
+  "image": "step51.jpg",
+  "t": 1797679318.23
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.59,
+  "phone_s": 4.2,
+  "image": "step52.jpg",
+  "t": 1797679323.14
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+x\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.61,
+  "phone_s": 5.12,
+  "image": "step53.jpg",
+  "t": 1797679328.99
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.52,
+  "phone_s": 4.99,
+  "image": "step54.jpg",
+  "t": 1797679334.65
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.55,
+  "phone_s": 3.82,
+  "image": "step55.jpg",
+  "t": 1797679339.13
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+x\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.58,
+  "phone_s": 5.16,
+  "image": "step56.jpg",
+  "t": 1797679344.99
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+v"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+v",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+v\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.5,
+  "phone_s": 5.02,
+  "image": "step57.jpg",
+  "t": 1797679350.64
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+a"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+a",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Pick up groceries: Milk and Bread and Apples.\nA journey of a thousand miles begins with a single step.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"key\": \"ctrl+a\"}, \"tool\": \"phone_key\"}",
+  "reasoning": "",
+  "model_s": 0.58,
+  "phone_s": 3.86,
+  "image": "step58.jpg",
+  "t": 1797679355.2
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_key",
+  "args": {
+   "key": "ctrl+x"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "key": "ctrl+x",
+    "via": "keyevent",
+    "texts": [
+     {
+      "text": "note_XdV1f",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\n  \"args\": {\n    \"key\": \"ctrl+x\"\n  },\n  \"tool\": \"phone_key\"\n}",
+  "reasoning": "",
+  "model_s": 0.54,
+  "phone_s": 5.1,
+  "image": "step59.jpg",
+  "t": 1797679360.96
+ }
+]

@@ -1,0 +1,45 @@
+{
+  "task": "MarkorAddNoteHeader",
+  "suite": "level1-v1",
+  "seed": 1003,
+  "params": {
+    "original_name": "SBCb_alert_jelly.txt",
+    "original_content": "Actions speak louder than words.",
+    "new_name": "final_best_cow.txt",
+    "header": "3S3coHdoIaybo3xq41pA"
+  },
+  "goal": "Update the Markor note SBCb_alert_jelly.txt by adding the following text, along with a new blank line before the existing content: \"3S3coHdoIaybo3xq41pA\", and rename it to final_best_cow.txt.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:51:20",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "Done. In Markor I opened `SBCb_alert_jelly.txt`, typed the text at the very top of the note so it now reads:\n\n```\n3S3coHdoIaybo3xq41pA\n\nActions speak louder than words.\n```\n\n(i.e. the new text plus a blank line before the original content), saved it, then used the file list's Rename action to change the filename to `final_best_cow.txt`. Reopening the renamed file confirms the updated content is persisted.",
+  "actions": 21,
+  "seconds": 125.7,
+  "model_seconds": 21.7,
+  "phone_seconds": 101.8,
+  "prompt_tokens": 161972,
+  "completion_tokens": 2550,
+  "reasoning_tokens": 1404,
+  "cost_usd": 0.0085,
+  "providers_seen": [
+    "Fireworks"
+  ],
+  "video": "video.mp4",
+  "finished": "2026-12-19T10:53:30"
+}

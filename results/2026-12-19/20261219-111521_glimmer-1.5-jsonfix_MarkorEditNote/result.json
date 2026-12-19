@@ -1,0 +1,45 @@
+{
+  "task": "MarkorEditNote",
+  "suite": "level1-v1",
+  "seed": 1001,
+  "params": {
+    "file_name": "note_XdV1f.txt",
+    "edit_type": "header",
+    "header": "A journey of a thousand miles begins with a single step."
+  },
+  "goal": "Edit note_XdV1f.txt in Markor. Add to the top of the note A journey of a thousand miles begins with a single step.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5-jsonfix",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:15:24",
+  "checker": 0.0,
+  "outcome": "out_of_actions",
+  "error": null,
+  "reply": null,
+  "actions": 60,
+  "seconds": 435.0,
+  "model_seconds": 34.7,
+  "phone_seconds": 371.9,
+  "prompt_tokens": 513204,
+  "completion_tokens": 1192,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.09121,
+  "providers_seen": [
+    "Inworld"
+  ],
+  "video": "video.mp4",
+  "video_started_at": 1797678924.988804,
+  "finished": "2026-12-19T11:22:44"
+}

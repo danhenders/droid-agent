@@ -1,0 +1,10 @@
+droid-agent
+Copyright 2026 the droid-agent authors
+
+The phone tool design (tool names, parameters, result shapes, screen-text rules, settle timings, swipe geometry)
+and the operating guide text in droidagent/tools.py are adapted from MuseDive Android v0.1.0,
+Copyright 2026 notef, licensed under the Apache License, Version 2.0:
+https://github.com/notef-neighbor/musedive-android
+
+Task set-up and checking in eval/ use AndroidWorld (Apache License 2.0):
+https://github.com/google-research/android_world

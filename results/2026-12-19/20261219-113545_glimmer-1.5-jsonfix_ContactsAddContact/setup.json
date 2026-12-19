@@ -1,0 +1,26 @@
+{
+  "task": "ContactsAddContact",
+  "suite": "level1-v1",
+  "seed": 1004,
+  "params": {
+    "name": "Ava Martin",
+    "number": "+19883350295"
+  },
+  "goal": "Create a new contact for Ava Martin. Their number is +19883350295.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5-jsonfix",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:35:47"
+}

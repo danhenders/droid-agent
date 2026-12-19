@@ -1,0 +1,45 @@
+{
+  "task": "MarkorChangeNoteContent",
+  "suite": "level1-v1",
+  "seed": 1002,
+  "params": {
+    "original_name": "irhK_busy_mouse.md",
+    "new_name": "2023_01_21_best_dog.txt",
+    "updated_content": "JPUkCO5r30GJ6BrXgSNy"
+  },
+  "goal": "Update the content of irhK_busy_mouse.md to \"JPUkCO5r30GJ6BrXgSNy\" in Markor and change its name to 2023_01_21_best_dog.txt.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5-jsonfix",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:22:46",
+  "checker": 0.0,
+  "outcome": "out_of_actions",
+  "error": null,
+  "reply": null,
+  "actions": 60,
+  "seconds": 347.7,
+  "model_seconds": 31.8,
+  "phone_seconds": 308.4,
+  "prompt_tokens": 441305,
+  "completion_tokens": 1156,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.06715,
+  "providers_seen": [
+    "Inworld"
+  ],
+  "video": "video.mp4",
+  "video_started_at": 1797679366.292696,
+  "finished": "2026-12-19T11:28:38"
+}

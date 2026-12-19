@@ -1,0 +1,44 @@
+{
+  "task": "MarkorCreateNote",
+  "suite": "level1-v1",
+  "seed": 1000,
+  "params": {
+    "file_name": "edited_warm_bear.txt",
+    "text": "Parents' evening at school this Wednesday."
+  },
+  "goal": "Create a new note in Markor named edited_warm_bear.txt with the following text: Parents' evening at school this Wednesday.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5-jsonfix",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:13:51",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "Created a new note in Markor named edited_warm_bear.txt containing the text: \"Parents' evening at school this Wednesday.\" and saved it.",
+  "actions": 7,
+  "seconds": 84.0,
+  "model_seconds": 4.0,
+  "phone_seconds": 73.4,
+  "prompt_tokens": 25615,
+  "completion_tokens": 224,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00228,
+  "providers_seen": [
+    "Inworld"
+  ],
+  "video": "video.mp4",
+  "video_started_at": 1797678831.2868211,
+  "finished": "2026-12-19T11:15:21"
+}

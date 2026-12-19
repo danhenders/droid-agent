@@ -1,0 +1,46 @@
+{
+  "task": "MarkorAddNoteHeader",
+  "suite": "level1-v1",
+  "seed": 1003,
+  "params": {
+    "original_name": "SBCb_alert_jelly.txt",
+    "original_content": "Actions speak louder than words.",
+    "new_name": "final_best_cow.txt",
+    "header": "3S3coHdoIaybo3xq41pA"
+  },
+  "goal": "Update the Markor note SBCb_alert_jelly.txt by adding the following text, along with a new blank line before the existing content: \"3S3coHdoIaybo3xq41pA\", and rename it to final_best_cow.txt.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5-jsonfix",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:28:40",
+  "checker": 0.0,
+  "outcome": "out_of_actions",
+  "error": null,
+  "reply": null,
+  "actions": 60,
+  "seconds": 419.6,
+  "model_seconds": 33.9,
+  "phone_seconds": 357.2,
+  "prompt_tokens": 500356,
+  "completion_tokens": 1116,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.0884,
+  "providers_seen": [
+    "Inworld"
+  ],
+  "video": "video.mp4",
+  "video_started_at": 1797679720.443529,
+  "finished": "2026-12-19T11:35:45"
+}

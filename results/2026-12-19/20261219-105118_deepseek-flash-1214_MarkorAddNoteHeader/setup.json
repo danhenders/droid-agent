@@ -1,0 +1,28 @@
+{
+  "task": "MarkorAddNoteHeader",
+  "suite": "level1-v1",
+  "seed": 1003,
+  "params": {
+    "original_name": "SBCb_alert_jelly.txt",
+    "original_content": "Actions speak louder than words.",
+    "new_name": "final_best_cow.txt",
+    "header": "3S3coHdoIaybo3xq41pA"
+  },
+  "goal": "Update the Markor note SBCb_alert_jelly.txt by adding the following text, along with a new blank line before the existing content: \"3S3coHdoIaybo3xq41pA\", and rename it to final_best_cow.txt.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:51:20"
+}

@@ -1,0 +1,844 @@
+[
+ {
+  "kind": "tool",
+  "tool": "phone_open",
+  "args": {
+   "tool": "phone_open",
+   "args": {
+    "name": "Markor"
+   }
+  },
+  "result": {
+   "ok": false,
+   "error": "bad arguments for phone_open: Phone.open() got an unexpected keyword argument 'tool'"
+  },
+  "content": "{ \"args\": {\"tool\": \"phone_open\", \"args\": {\"name\": \"Markor\"}} , \"tool\": \"phone_open\" }",
+  "reasoning": "",
+  "model_s": 0.49,
+  "phone_s": 0.0,
+  "image": "step00.jpg",
+  "t": 1797678835.53
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_open",
+  "args": {
+   "name": "Markor"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "opened": true,
+    "package": "net.gsantner.markor",
+    "texts": [
+     {
+      "text": "Markor",
+      "x": 49,
+      "y": 77,
+      "w": 65,
+      "h": 27
+     },
+     {
+      "text": "Go to",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Sort by",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "..",
+      "x": 66,
+      "y": 118,
+      "w": 11,
+      "h": 26
+     },
+     {
+      "text": "Folder ..",
+      "x": 206,
+      "y": 128,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "/storage/emulated/0/Documents",
+      "x": 171,
+      "y": 140,
+      "w": 221,
+      "h": 20
+     },
+     {
+      "text": ".app",
+      "x": 79,
+      "y": 172,
+      "w": 37,
+      "h": 26
+     },
+     {
+      "text": "Folder .app",
+      "x": 206,
+      "y": 182,
+      "w": 411,
+      "h": 46
+     },
+     {
+      "text": "10/15/2023, 15:37",
+      "x": 122,
+      "y": 195,
+      "w": 123,
+      "h": 20
+     },
+     {
+      "text": "Create a new file or folder",
+      "x": 367,
+      "y": 790,
+      "w": 56,
+      "h": 56
+     },
+     {
+      "text": "Files",
+      "x": 51,
+      "y": 875,
+      "w": 29,
+      "h": 19,
+      "selected": true
+     },
+     {
+      "text": "To-Do",
+      "x": 154,
+      "y": 876,
+      "w": 32,
+      "h": 16
+     },
+     {
+      "text": "QuickNote",
+      "x": 257,
+      "y": 876,
+      "w": 57,
+      "h": 16
+     },
+     {
+      "text": "More",
+      "x": 360,
+      "y": 876,
+      "w": 28,
+      "h": 16
+     }
+    ],
+    "settled": true,
+    "keyboard_visible": false,
+    "outcome": "verified",
+    "reason": "ok"
+   }
+  },
+  "content": "{\"args\": {\"name\": \"Markor\"}, \"tool\": \"phone_open\"}",
+  "reasoning": "",
+  "model_s": 0.37,
+  "phone_s": 10.15,
+  "image": "step01.jpg",
+  "t": 1797678846.41
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "x": 367,
+   "y": 790
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 367,
+    "tapped_y": 790,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "Name",
+      "x": 206,
+      "y": 352,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "my_note",
+      "x": 142,
+      "y": 366,
+      "w": 221,
+      "h": 41,
+      "editable": true,
+      "focused": true,
+      "hint": true
+     },
+     {
+      "text": ".txt",
+      "x": 300,
+      "y": 366,
+      "w": 95,
+      "h": 41,
+      "editable": true
+     },
+     {
+      "text": "Type",
+      "x": 45,
+      "y": 403,
+      "w": 26,
+      "h": 16
+     },
+     {
+      "text": "Markdown",
+      "x": 182,
+      "y": 423,
+      "w": 299,
+      "h": 22
+     },
+     {
+      "text": "Template",
+      "x": 57,
+      "y": 452,
+      "w": 51,
+      "h": 16
+     },
+     {
+      "text": "Empty file",
+      "x": 182,
+      "y": 472,
+      "w": 299,
+      "h": 22
+     },
+     {
+      "text": "- Folder is created without file extension",
+      "x": 206,
+      "y": 524,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "- Files and folders are not overwritten",
+      "x": 206,
+      "y": 540,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "FOLDER",
+      "x": 65,
+      "y": 580,
+      "w": 74,
+      "h": 54
+     },
+     {
+      "text": "CANCEL",
+      "x": 281,
+      "y": 580,
+      "w": 77,
+      "h": 54
+     },
+     {
+      "text": "OK",
+      "x": 351,
+      "y": 580,
+      "w": 64,
+      "h": 54
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"x\": 367, \"y\": 790}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.44,
+  "phone_s": 7.49,
+  "image": "step02.jpg",
+  "t": 1797678855.0
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "edited_warm_bear",
+   "label": "my_note",
+   "clear": true
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 16,
+    "tapped_x": 142,
+    "tapped_y": 366,
+    "committed": true,
+    "texts": [
+     {
+      "text": "Name",
+      "x": 206,
+      "y": 196,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "edited_warm_bear",
+      "x": 142,
+      "y": 210,
+      "w": 221,
+      "h": 41,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": ".txt",
+      "x": 300,
+      "y": 210,
+      "w": 95,
+      "h": 41,
+      "editable": true
+     },
+     {
+      "text": "Type",
+      "x": 45,
+      "y": 247,
+      "w": 26,
+      "h": 16
+     },
+     {
+      "text": "Markdown",
+      "x": 182,
+      "y": 267,
+      "w": 299,
+      "h": 22
+     },
+     {
+      "text": "Template",
+      "x": 57,
+      "y": 295,
+      "w": 51,
+      "h": 16
+     },
+     {
+      "text": "Empty file",
+      "x": 182,
+      "y": 316,
+      "w": 299,
+      "h": 22
+     },
+     {
+      "text": "- Folder is created without file extension",
+      "x": 206,
+      "y": 368,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "- Files and folders are not overwritten",
+      "x": 206,
+      "y": 384,
+      "w": 347,
+      "h": 16
+     },
+     {
+      "text": "FOLDER",
+      "x": 65,
+      "y": 424,
+      "w": 74,
+      "h": 54
+     },
+     {
+      "text": "CANCEL",
+      "x": 281,
+      "y": 424,
+      "w": 77,
+      "h": 54
+     },
+     {
+      "text": "OK",
+      "x": 351,
+      "y": 424,
+      "w": 64,
+      "h": 54
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"text\": \"edited_warm_bear\", \"label\": \"my_note\", \"clear\": true}, \"tool\": \"phone_type\"}",
+  "reasoning": "",
+  "model_s": 0.44,
+  "phone_s": 18.53,
+  "image": "step03.jpg",
+  "t": 1797678874.71
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "OK"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 351,
+    "tapped_y": 424,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "edited_warm_bear",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 868,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 868,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": true,
+    "keyboard_visible": false
+   }
+  },
+  "content": "{\"args\": {\"label\": \"OK\"}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.42,
+  "phone_s": 12.13,
+  "image": "step04.jpg",
+  "t": 1797678887.9
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_type",
+  "args": {
+   "text": "Parents' evening at school this Wednesday.",
+   "x": 206,
+   "y": 400
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "requested_method": "auto",
+    "method": "ime",
+    "length": 42,
+    "tapped_x": 206,
+    "tapped_y": 400,
+    "committed": true,
+    "texts": [
+     {
+      "text": "edited_warm_bear",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Parents' evening at school this Wednesday.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": true,
+    "screen_changed": true,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"text\": \"Parents' evening at school this Wednesday.\", \"x\": 206, \"y\": 400}, \"tool\": \"phone_type\"}",
+  "reasoning": "",
+  "model_s": 0.47,
+  "phone_s": 16.21,
+  "image": "step05.jpg",
+  "t": 1797678905.29
+ },
+ {
+  "kind": "tool",
+  "tool": "phone_tap",
+  "args": {
+   "label": "Save"
+  },
+  "result": {
+   "ok": true,
+   "payload": {
+    "tapped_x": 311,
+    "tapped_y": 77,
+    "width": 411,
+    "height": 914,
+    "via": "gesture",
+    "texts": [
+     {
+      "text": "edited_warm_bear",
+      "x": 94,
+      "y": 77,
+      "w": 155,
+      "h": 27
+     },
+     {
+      "text": "Undo",
+      "x": 191,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Redo",
+      "x": 231,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "View mode",
+      "x": 271,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Save",
+      "x": 311,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Search",
+      "x": 351,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "More options",
+      "x": 391,
+      "y": 77,
+      "w": 40,
+      "h": 48
+     },
+     {
+      "text": "Parents' evening at school this Wednesday.",
+      "x": 206,
+      "y": 318,
+      "w": 411,
+      "h": 427,
+      "editable": true,
+      "focused": true
+     },
+     {
+      "text": "Check list",
+      "x": 24,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Unordered list",
+      "x": 73,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Ordered list",
+      "x": 121,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Delete lines",
+      "x": 169,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Open link",
+      "x": 218,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Attach",
+      "x": 266,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Special Key",
+      "x": 314,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Date and time",
+      "x": 363,
+      "y": 556,
+      "w": 48,
+      "h": 40
+     },
+     {
+      "text": "Indent",
+      "x": 399,
+      "y": 556,
+      "w": 24,
+      "h": 40
+     }
+    ],
+    "settled": false,
+    "screen_changed": false,
+    "keyboard_visible": true
+   }
+  },
+  "content": "{\"args\": {\"label\": \"Save\"}, \"tool\": \"phone_tap\"}",
+  "reasoning": "",
+  "model_s": 0.74,
+  "phone_s": 8.91,
+  "image": "step06.jpg",
+  "t": 1797678915.62
+ },
+ {
+  "kind": "reply",
+  "content": "Created a new note in Markor named edited_warm_bear.txt containing the text: \"Parents' evening at school this Wednesday.\" and saved it.",
+  "reasoning": "",
+  "model_s": 0.65,
+  "t": 1797678916.26
+ }
+]

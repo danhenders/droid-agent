@@ -1,0 +1,26 @@
+{
+  "task": "MarkorCreateNote",
+  "suite": "level1-v1",
+  "seed": 1000,
+  "params": {
+    "file_name": "edited_warm_bear.txt",
+    "text": "Parents' evening at school this Wednesday."
+  },
+  "goal": "Create a new note in Markor named edited_warm_bear.txt with the following text: Parents' evening at school this Wednesday.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:47:36"
+}

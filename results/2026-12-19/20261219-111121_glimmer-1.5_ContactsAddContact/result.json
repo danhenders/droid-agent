@@ -1,0 +1,44 @@
+{
+  "task": "ContactsAddContact",
+  "suite": "level1-v1",
+  "seed": 1004,
+  "params": {
+    "name": "Ava Martin",
+    "number": "+19883350295"
+  },
+  "goal": "Create a new contact for Ava Martin. Their number is +19883350295.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "glimmer-1.5",
+  "model": "meta/muse-glimmer-1.5",
+  "provider": "inworld",
+  "mode": "json",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T11:11:24",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "Created a new contact for Ava Martin with phone number +1 988-335-0295.",
+  "actions": 10,
+  "seconds": 128.0,
+  "model_seconds": 11.4,
+  "phone_seconds": 109.8,
+  "prompt_tokens": 57262,
+  "completion_tokens": 275,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00591,
+  "providers_seen": [
+    "Inworld"
+  ],
+  "video": "video.mp4",
+  "video_started_at": 1797678684.572635,
+  "finished": "2026-12-19T11:13:38"
+}

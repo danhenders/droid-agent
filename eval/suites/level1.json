@@ -1,0 +1,11 @@
+{
+  "name": "level1",
+  "source": "AndroidWorld tasks; same order (and so the same seeds) as the 18-19 Dec 2026 runs",
+  "tasks": [
+    "MarkorCreateNote",
+    "MarkorEditNote",
+    "MarkorChangeNoteContent",
+    "MarkorAddNoteHeader",
+    "ContactsAddContact"
+  ]
+}

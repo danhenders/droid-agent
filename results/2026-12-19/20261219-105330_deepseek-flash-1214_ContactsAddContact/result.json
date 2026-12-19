@@ -1,0 +1,43 @@
+{
+  "task": "ContactsAddContact",
+  "suite": "level1-v1",
+  "seed": 1004,
+  "params": {
+    "name": "Ava Martin",
+    "number": "+19883350295"
+  },
+  "goal": "Create a new contact for Ava Martin. Their number is +19883350295.",
+  "serial": "emulator-5556",
+  "android": "16",
+  "label": "deepseek-flash-1214",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "provider": "fireworks",
+  "mode": "tools",
+  "reasoning": "provider default",
+  "temperature": null,
+  "max_tokens": 8192,
+  "limits": {
+    "max_actions": 60,
+    "max_minutes": 20
+  },
+  "tools_version": "v0-musedive-copy",
+  "clock_changed": false,
+  "started": "2026-12-19T10:53:31",
+  "checker": 1.0,
+  "outcome": "replied",
+  "error": null,
+  "reply": "The contact was created and saved in the Contacts app: **Ava Martin**, phone **+1 988-335-0295** (Mobile) \u2014 which is +19883350295. The saved contact page shows the name and number correctly.",
+  "actions": 13,
+  "seconds": 103.1,
+  "model_seconds": 12.2,
+  "phone_seconds": 89.5,
+  "prompt_tokens": 69561,
+  "completion_tokens": 1458,
+  "reasoning_tokens": 552,
+  "cost_usd": 0.0031,
+  "providers_seen": [
+    "Fireworks"
+  ],
+  "video": "video.mp4",
+  "finished": "2026-12-19T10:55:19"
+}
